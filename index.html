@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Code Compiler App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Online Code Compiler</h1>
+
+  <label for="language">Choose Language:</label>
+  <select id="language">
+    <option value="0">Python</option>
+    <option value="4">JavaScript</option>
+    <option value="7">C</option>
+    <option value="77">C++</option>
+    <option value="8">Java</option>
+  </select>
+
+  <textarea id="code" placeholder="Write your code here..."></textarea><br>
+  <button onclick="compileCode()">Compile Code</button>
+
+  <div id="output">Output will appear here...</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
